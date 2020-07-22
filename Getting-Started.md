@@ -39,4 +39,4 @@ public abstract class YourBaseState extends GameState<YourData> {
 
 You have to implement / override `onUpdate` which will be called every second. If you want, you can override `onStart` and `onEnd` as well. Those are useful for initializing and cleaning the state (removing bossbars, etc.). 
 
-`onUpdate` returns the GameState which will be used for the next iteration. So if you want to keep the current gamestate, simply `return this`. If you want to switch to another gamestate `return OtherState(this)`.
+`onUpdate` returns the GameState which will be used for the next iteration. So if you want to keep the current gamestate, simply `return this`. If you want to switch to another gamestate `return new OtherState(this)`.
